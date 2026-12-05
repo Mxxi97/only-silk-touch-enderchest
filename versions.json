@@ -6,7 +6,7 @@
       "minecraft": "1.21.1",
       "neoforge": "21.1.268",
       "forge": "1.21.1-52.1.21",
-      "fabric": "0.116.18+1.21.1",
+      "fabric": "0.116.19+1.21.1",
       "beta": false,
       "parchment": "2024.11.17"
     },
@@ -86,7 +86,7 @@
       "minecraft": "1.21.11",
       "neoforge": "21.11.48",
       "forge": "1.21.11-61.2.5",
-      "fabric": "0.141.6+1.21.11",
+      "fabric": "0.141.7+1.21.11",
       "beta": false,
       "parchment": "2025.12.20"
     },
@@ -94,7 +94,7 @@
       "minecraft": "26.1",
       "neoforge": "26.1.0.19-beta",
       "forge": "26.1-62.0.9",
-      "fabric": "0.155.3+26.1.2",
+      "fabric": "0.155.4+26.1.2",
       "beta": true,
       "parchment": null
     },
@@ -102,7 +102,7 @@
       "minecraft": "26.1.1",
       "neoforge": "26.1.1.15-beta",
       "forge": "26.1.1-63.0.2",
-      "fabric": "0.155.3+26.1.2",
+      "fabric": "0.155.4+26.1.2",
       "beta": true,
       "parchment": null
     },
@@ -110,7 +110,7 @@
       "minecraft": "26.1.2",
       "neoforge": "26.1.2.130",
       "forge": "26.1.2-64.1.6",
-      "fabric": "0.155.3+26.1.2",
+      "fabric": "0.155.4+26.1.2",
       "beta": false,
       "parchment": null
     },
@@ -118,7 +118,7 @@
       "minecraft": "26.2",
       "neoforge": "26.2.0.95",
       "forge": "26.2-65.1.6",
-      "fabric": "0.161.0+26.2",
+      "fabric": "0.161.1+26.2",
       "beta": false,
       "parchment": null
     },
@@ -126,7 +126,7 @@
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "forge": "26.3-66.1.9",
-      "fabric": "0.168.0+26.3",
+      "fabric": "0.169.0+26.3",
       "beta": false,
       "parchment": null
     }
