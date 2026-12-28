@@ -129,6 +129,22 @@
       "fabric": "0.169.0+26.3",
       "beta": false,
       "parchment": null
+    },
+    {
+      "minecraft": "26.4",
+      "neoforge": "26.4.0.34-beta",
+      "forge": "26.4-67.0.8",
+      "fabric": "0.170.1+26.4.1",
+      "beta": true,
+      "parchment": null
+    },
+    {
+      "minecraft": "26.4.1",
+      "neoforge": "26.4.1.7-beta",
+      "forge": "26.4.1-68.0.2",
+      "fabric": "0.170.1+26.4.1",
+      "beta": true,
+      "parchment": null
     }
   ]
 }
