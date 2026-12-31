@@ -8,7 +8,7 @@
       "forge": "1.21.1-52.1.24",
       "fabric": "0.116.19+1.21.1",
       "beta": false,
-      "parchment": null
+      "parchment": "2024.11.17"
     },
     {
       "minecraft": "1.21.2",
@@ -24,7 +24,7 @@
       "forge": "1.21.3-53.1.16",
       "fabric": "0.114.1+1.21.3",
       "beta": false,
-      "parchment": null
+      "parchment": "2024.12.07"
     },
     {
       "minecraft": "1.21.4",
@@ -32,7 +32,7 @@
       "forge": "1.21.4-54.1.22",
       "fabric": "0.119.4+1.21.4",
       "beta": false,
-      "parchment": null
+      "parchment": "2025.03.23"
     },
     {
       "minecraft": "1.21.5",
@@ -40,7 +40,7 @@
       "forge": "1.21.5-55.1.18",
       "fabric": "0.128.2+1.21.5",
       "beta": false,
-      "parchment": null
+      "parchment": "2025.06.15"
     },
     {
       "minecraft": "1.21.6",
@@ -48,7 +48,7 @@
       "forge": "1.21.6-56.0.9",
       "fabric": "0.128.2+1.21.6",
       "beta": true,
-      "parchment": null
+      "parchment": "2025.06.29"
     },
     {
       "minecraft": "1.21.7",
@@ -56,7 +56,7 @@
       "forge": "1.21.7-57.0.3",
       "fabric": "0.129.0+1.21.7",
       "beta": true,
-      "parchment": null
+      "parchment": "2025.07.18"
     },
     {
       "minecraft": "1.21.8",
@@ -64,7 +64,7 @@
       "forge": "1.21.8-58.1.26",
       "fabric": "0.136.1+1.21.8",
       "beta": false,
-      "parchment": null
+      "parchment": "2025.09.14"
     },
     {
       "minecraft": "1.21.9",
@@ -72,7 +72,7 @@
       "forge": "1.21.9-59.0.5",
       "fabric": "0.134.1+1.21.9",
       "beta": true,
-      "parchment": null
+      "parchment": "2025.10.05"
     },
     {
       "minecraft": "1.21.10",
@@ -80,7 +80,7 @@
       "forge": "1.21.10-60.1.18",
       "fabric": "0.138.4+1.21.10",
       "beta": false,
-      "parchment": null
+      "parchment": "2025.10.12"
     },
     {
       "minecraft": "1.21.11",
@@ -88,7 +88,7 @@
       "forge": "1.21.11-61.2.7",
       "fabric": "0.141.7+1.21.11",
       "beta": false,
-      "parchment": null
+      "parchment": "2025.12.20"
     },
     {
       "minecraft": "26.1",
@@ -140,7 +140,7 @@
     },
     {
       "minecraft": "26.4.1",
-      "neoforge": "26.4.1.7-beta",
+      "neoforge": "26.4.1.8-beta",
       "forge": "26.4.1-68.0.4",
       "fabric": "0.170.1+26.4.1",
       "beta": true,
